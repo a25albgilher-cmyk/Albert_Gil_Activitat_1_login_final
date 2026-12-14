@@ -1,0 +1,4 @@
+Coloca aquí los archivos requeridos por el profesor antes de abrir Unity:
+Mono.Data.Sqlite.dll (desde tu instalación de Unity)
+sqlite3.dll y sqlite3.def (ZIP DLL Windows x64 de https://sqlite.org/download.html)
+Consulta README.md en la raíz del proyecto.
